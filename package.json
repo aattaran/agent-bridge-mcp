@@ -1,5 +1,5 @@
 {
-  "name": "agent-bridge-mcp",
+  "name": "@aattaran/agent-bridge-mcp",
   "version": "0.1.0",
   "mcpName": "io.github.aattaran/agent-bridge-mcp",
   "description": "Real-time multi-agent MCP bridge: message and orchestrate live local coding agents across terminals, IDEs, and machines from claude.ai web/mobile, Slack, or Claude Code Routines — with OAuth 2.1, zero-token push listeners, multiplexed wait_events, and Routine /fire webhooks.",

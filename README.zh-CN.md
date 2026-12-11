@@ -23,14 +23,14 @@
 
 ```bash
 # 1. 初始化配置并启动本地守护进程
-npx -y agent-bridge-mcp init
-npx -y agent-bridge-mcp start --workspaces ~/workspaces
+npx -y github:aattaran/agent-bridge-mcp init
+npx -y github:aattaran/agent-bridge-mcp start --workspaces ~/workspaces
 
 # 2. 注册到 Claude Code / Cursor / Antigravity
-claude mcp add agent-bridge -- npx -y agent-bridge-mcp mcp
+claude mcp add agent-bridge -- npx -y github:aattaran/agent-bridge-mcp mcp
 
 # 3. 运行内置连通性自检
-npx -y agent-bridge-mcp smoke
+npx -y github:aattaran/agent-bridge-mcp smoke
 ```
 
 ### 配置 Claude Code Routine `/fire` Webhook
@@ -46,15 +46,15 @@ AGENT_BRIDGE_WEBHOOK_TOKEN=sk-ant-oat01-YOUR_TOKEN
 本地任意 Agent 或脚本即可触发实时唤醒：
 
 ```bash
-npx -y agent-bridge-mcp notify --from my-app --subject "CI" "全部测试通过，可进入审查"
+npx -y github:aattaran/agent-bridge-mcp notify --from my-app --subject "CI" "全部测试通过，可进入审查"
 ```
 
 ### 连接 `claude.ai` 网页 / 手机端
 
 ```bash
-npx -y agent-bridge-mcp set-passphrase
+npx -y github:aattaran/agent-bridge-mcp set-passphrase
 cloudflared tunnel --url http://127.0.0.1:3210
-npx -y agent-bridge-mcp start --public-url https://<你的隧道域名> --port 3210
+npx -y github:aattaran/agent-bridge-mcp start --public-url https://<你的隧道域名> --port 3210
 ```
 
 在 `claude.ai` → **Settings → Connectors → Add custom connector** 中填入 `https://<你的隧道域名>/mcp` 并输入你设置的口令即可完成授权。

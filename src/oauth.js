@@ -144,7 +144,7 @@ export function createOAuthProvider({
     async function authorize(client, params, res) {
         res.set(securityHeaders);
         if (!fs.existsSync(passphrasePath)) {
-            res.status(503).type('text/plain').send('Bridge owner passphrase is not set. Run: npx agent-bridge-mcp set-passphrase');
+            res.status(503).type('text/plain').send('Bridge owner passphrase is not set. Run: npx -y github:aattaran/agent-bridge-mcp set-passphrase');
             return;
         }
         if (params.resource && params.resource.href !== resourceUrl.href) {

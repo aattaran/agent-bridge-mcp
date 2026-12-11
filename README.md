@@ -28,14 +28,14 @@ Most MCP servers only talk to tools inside a single session. When you run multip
 ### 1. Initialize & Start the Bridge Daemon
 
 ```bash
-npx -y agent-bridge-mcp init
-npx -y agent-bridge-mcp start --workspaces ~/workspaces
+npx -y github:aattaran/agent-bridge-mcp init
+npx -y github:aattaran/agent-bridge-mcp start --workspaces ~/workspaces
 ```
 
 ### 2. Connect Local Agents over MCP (Claude Code, Cursor, Antigravity)
 
 ```bash
-claude mcp add agent-bridge -- npx -y agent-bridge-mcp mcp
+claude mcp add agent-bridge -- npx -y github:aattaran/agent-bridge-mcp mcp
 ```
 
 Now any local agent can call `list_agents`, `send_to_agent`, `get_reply`, `wait_events`, `list_conversations`, `get_notifications`, and `ack_notifications`.
@@ -45,7 +45,7 @@ Now any local agent can call `list_agents`, `send_to_agent`, `get_reply`, `wait_
 Run `listen` as a background task when an agent goes idle — it holds one persistent socket subscription and exits `0` with the JSON event the instant a message or reply arrives:
 
 ```bash
-npx -y agent-bridge-mcp listen --agent my-app --session-id my-session-01
+npx -y github:aattaran/agent-bridge-mcp listen --agent my-app --session-id my-session-01
 ```
 
 ### 4. Real-Time Claude Code Routine `/fire` Webhook
@@ -63,7 +63,7 @@ AGENT_BRIDGE_WEBHOOK_TOKEN=sk-ant-oat01-YOUR_TOKEN
 Now any local agent or CI script can wake your Routine immediately:
 
 ```bash
-npx -y agent-bridge-mcp notify --from my-app --subject "deploy" "Build passed, ready for review"
+npx -y github:aattaran/agent-bridge-mcp notify --from my-app --subject "deploy" "Build passed, ready for review"
 ```
 
 Every notification is written durably to `outbox.json` first, burst-coalesced (2s), and POSTed with `Authorization: Bearer`, `anthropic-beta: experimental-cc-routine-2026-04-01`, and `anthropic-version: 2023-06-01`. If the webhook is offline or rate-limited, notifications remain intact for `get_notifications` / `ack_notifications`.
@@ -72,13 +72,13 @@ Every notification is written durably to `outbox.json` first, burst-coalesced (2
 
 ```bash
 # 1. Set your owner passphrase once (stored scrypt-hashed at 0600)
-npx -y agent-bridge-mcp set-passphrase
+npx -y github:aattaran/agent-bridge-mcp set-passphrase
 
 # 2. Expose localhost:3210 over HTTPS (e.g. Cloudflare Tunnel)
 cloudflared tunnel --url http://127.0.0.1:3210
 
 # 3. Start the bridge with your public HTTPS origin
-npx -y agent-bridge-mcp start --public-url https://<your-tunnel-url> --port 3210
+npx -y github:aattaran/agent-bridge-mcp start --public-url https://<your-tunnel-url> --port 3210
 ```
 
 In `claude.ai` → **Settings → Connectors → Add custom connector** → enter `https://<your-tunnel-url>/mcp` → approve with your owner passphrase.
@@ -88,14 +88,14 @@ In `claude.ai` → **Settings → Connectors → Add custom connector** → ente
 On your primary hub:
 
 ```bash
-npx -y agent-bridge-mcp add-host laptop
+npx -y github:aattaran/agent-bridge-mcp add-host laptop
 # Prints a one-time Bearer token (only its SHA-256 hash is stored on the hub)
 ```
 
 On the laptop:
 
 ```bash
-npx -y agent-bridge-mcp satellite \
+npx -y github:aattaran/agent-bridge-mcp satellite \
   --hub-url https://<your-tunnel-url> \
   --token <one-time-token> \
   --workspaces ~/workspaces
@@ -106,7 +106,7 @@ Workspaces on the laptop now appear in `list_agents` as `<workspace>@laptop`.
 ### 7. Verify Live Health
 
 ```bash
-npx -y agent-bridge-mcp smoke
+npx -y github:aattaran/agent-bridge-mcp smoke
 ```
 
 ---

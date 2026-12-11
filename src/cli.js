@@ -117,10 +117,10 @@ async function cmdInit(flags) {
         '',
         'Next steps:',
         '  1. Edit .env with your workspace roots (and optional AGENT_BRIDGE_PUBLIC_URL / AGENT_BRIDGE_WEBHOOK_URL).',
-        '  2. If using claude.ai remote OAuth 2.1: npx agent-bridge-mcp set-passphrase',
-        '  3. Start the bridge daemon:            npx agent-bridge-mcp start',
-        '  4. Register local MCP in Claude Code:  claude mcp add agent-bridge -- npx -y agent-bridge-mcp mcp',
-        '  5. Run live self-check:                npx agent-bridge-mcp smoke',
+        '  2. If using claude.ai remote OAuth 2.1: npx -y github:aattaran/agent-bridge-mcp set-passphrase',
+        '  3. Start the bridge daemon:            npx -y github:aattaran/agent-bridge-mcp start',
+        '  4. Register local MCP in Claude Code:  claude mcp add agent-bridge -- npx -y github:aattaran/agent-bridge-mcp mcp',
+        '  5. Run live self-check:                npx -y github:aattaran/agent-bridge-mcp smoke',
     ].join('\n'));
 }
 

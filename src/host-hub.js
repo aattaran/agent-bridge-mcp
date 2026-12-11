@@ -88,7 +88,7 @@ export function createHostHub({
         if (msg.ifOffline !== undefined && !OFFLINE_POLICIES.has(msg.ifOffline)) {
             return { route: 'failed', error: `Invalid ifOffline policy: \`${String(msg.ifOffline).slice(0, 60)}\`. Expected "queue" or "claude".` };
         }
-        if (!isHost(host)) return { route: 'failed', error: `No satellite host \`${host.slice(0, 40)}\`. Add one with \`npx agent-bridge-mcp add-host ${host}\`.` };
+        if (!isHost(host)) return { route: 'failed', error: `No satellite host \`${host.slice(0, 40)}\`. Add one with \`npx -y github:aattaran/agent-bridge-mcp add-host ${host}\`.` };
         const jobId = newId();
         const originId = newId();
         capSet(origins, MAX_ORIGINS, originId, { host, slug, origin: msg.origin });
