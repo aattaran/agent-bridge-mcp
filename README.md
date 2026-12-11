@@ -149,6 +149,14 @@ npm run test:isolated
 
 ---
 
+## Glama MCP Directory
+
+[![agent-bridge-mcp MCP server](https://glama.ai/mcp/servers/aattaran/agent-bridge-mcp/badge)](https://glama.ai/mcp/servers/aattaran/agent-bridge-mcp)
+
+View [agent-bridge-mcp on Glama](https://glama.ai/mcp/servers/aattaran/agent-bridge-mcp) to browse its MCP tools, check its quality score, or test it online with [MCP Inspector](https://glama.ai/mcp/inspector).
+
+---
+
 ## Multi-Model Agent Stack by Ali Attaran
 
 Explore the companion open-source tools built to work together:
