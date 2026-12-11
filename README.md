@@ -3,7 +3,7 @@
 English | [简体中文](README.zh-CN.md)
 
 [![CI](https://github.com/aattaran/agent-bridge-mcp/actions/workflows/test.yml/badge.svg)](https://github.com/aattaran/agent-bridge-mcp/actions/workflows/test.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](LICENSE)
 
 **Connect your live local coding agents across terminals, IDEs, and machines to `claude.ai` (web & mobile), Slack, and Claude Code Routines — with built-in OAuth 2.1, zero-token push listeners, multiplexed `wait_events`, and real-time `/fire` webhook wakeups.**
 
@@ -165,4 +165,7 @@ Explore the companion open-source tools built to work together:
 
 ## License
 
-MIT
+Dual-licensed:
+
+- **Open Source — [GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later)](LICENSE):** Any fork, modified version, or network-deployed / SaaS application built on `agent-bridge-mcp` must retain attribution to Ali Attaran (`https://github.com/aattaran/agent-bridge-mcp`) per the [NOTICE](NOTICE) file and make its complete Corresponding Source publicly available free of charge under AGPLv3.
+- **Commercial License:** For closed-source or proprietary commercial use without AGPLv3 source-disclosure obligations, contact [ali@zoops.dev](mailto:ali@zoops.dev).

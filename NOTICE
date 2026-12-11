@@ -1,0 +1,37 @@
+agent-bridge-mcp
+Copyright (c) 2026 Ali Attaran
+Original repository: https://github.com/aattaran/agent-bridge-mcp
+
+================================================================================
+ATTRIBUTION & FORK / MODIFICATION NOTICE (AGPL-3.0 Section 7(b) & 7(c))
+================================================================================
+
+This software is dual-licensed:
+
+1. Open Source License — GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later)
+   See the LICENSE file for the complete license text.
+
+   In accordance with Section 7(b) and Section 7(c) of the GNU AGPLv3, any fork,
+   distribution, or modified version of this software (including network/hosted
+   services covered under Section 13) MUST:
+
+   - Retain this NOTICE file and all original copyright and attribution notices
+     identifying Ali Attaran and the original repository:
+     https://github.com/aattaran/agent-bridge-mcp
+   - Preserve reasonable legal notices and author attributions in the source
+     code, documentation, and any user interface or about/metadata surface where
+     the software or its origin is described.
+   - Clearly mark modified files and state prominently that the software was
+     modified from the original agent-bridge-mcp project by Ali Attaran.
+   - Make the complete Corresponding Source of any modified version or
+     network-deployed application/service publicly available free of charge under
+     AGPL-3.0-or-later (AGPLv3 Section 13).
+
+2. Commercial License
+   If you wish to integrate, modify, host, distribute, or monetize this
+   software or derivative works in proprietary/closed-source products or
+   commercial SaaS services without triggering AGPLv3 source-disclosure
+   obligations, a separate Commercial License is required.
+
+   To inquire about commercial licensing:
+   - Email: ali@zoops.dev

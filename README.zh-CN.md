@@ -3,7 +3,7 @@
 [English](README.md) | 简体中文
 
 [![CI](https://github.com/aattaran/agent-bridge-mcp/actions/workflows/test.yml/badge.svg)](https://github.com/aattaran/agent-bridge-mcp/actions/workflows/test.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](LICENSE)
 
 **将你本地终端、IDE 和多台机器上运行中的 AI 编程 Agent 连接成一个实时协作网络：支持从 `claude.ai` 网页/手机端远程控制、Slack 联动，以及通过 Claude Code Routine `/fire` Webhook 实时唤醒云端自动化任务。**
 
@@ -79,4 +79,7 @@ npm run test:isolated
 
 ## License
 
-MIT
+本项目采用双重许可（Dual-Licensed）：
+
+- **开源协议 — [GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later)](LICENSE)：** 任何基于 `agent-bridge-mcp` 的分支（Fork）、修改版本或网络部署/商业化 SaaS 服务，均须按照 [NOTICE](NOTICE) 文件保留对作者 Ali Attaran 及原仓库（`https://github.com/aattaran/agent-bridge-mcp`）的署名与修改说明，并须在 AGPLv3 协议下免费公开其完整的对应源代码。
+- **商业授权（Commercial License）：** 如需在闭源或专有商业产品/服务中使用且不希望受 AGPLv3 开源披露义务约束，请联系 [ali@zoops.dev](mailto:ali@zoops.dev)。
