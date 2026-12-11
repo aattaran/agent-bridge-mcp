@@ -1,0 +1,65 @@
+{
+  "name": "agent-bridge-mcp",
+  "version": "0.1.0",
+  "mcpName": "io.github.aattaran/agent-bridge-mcp",
+  "description": "Real-time multi-agent MCP bridge: message and orchestrate live local coding agents across terminals, IDEs, and machines from claude.ai web/mobile, Slack, or Claude Code Routines — with OAuth 2.1, zero-token push listeners, multiplexed wait_events, and Routine /fire webhooks.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aattaran/agent-bridge-mcp.git"
+  },
+  "homepage": "https://github.com/aattaran/agent-bridge-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/aattaran/agent-bridge-mcp/issues"
+  },
+  "files": [
+    "src/",
+    "screenshots/",
+    "server.json",
+    "glama.json",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "bin": {
+    "agent-bridge-mcp": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js start",
+    "init": "node src/cli.js init",
+    "mcp": "node src/cli.js mcp",
+    "channel": "node src/cli.js channel",
+    "listen": "node src/cli.js listen",
+    "notify": "node src/cli.js notify",
+    "satellite": "node src/cli.js satellite",
+    "smoke": "node src/cli.js smoke",
+    "test": "node --test tests/*.test.js",
+    "test:isolated": "bash scripts/isolated-test.sh"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "claude",
+    "claude-code",
+    "claude-code-routines",
+    "agent-bridge",
+    "multi-agent",
+    "remote-control",
+    "oauth",
+    "webhook",
+    "antigravity",
+    "cursor",
+    "slack"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "express": "^5.0.0",
+    "zod": "^4.6.7"
+  },
+  "optionalDependencies": {
+    "@slack/bolt": "^4.4.0"
+  }
+}

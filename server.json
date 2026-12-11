@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.aattaran/agent-bridge-mcp",
+  "title": "Agent Bridge MCP",
+  "description": "Real-time multi-agent MCP bridge: message and orchestrate live local coding agents across terminals, IDEs, and machines from claude.ai web/mobile, Slack, or Claude Code Routines with OAuth 2.1, zero-token push listeners, wait_events fan-out, and Routine /fire webhooks.",
+  "repository": {
+    "url": "https://github.com/aattaran/agent-bridge-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "agent-bridge-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

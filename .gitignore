@@ -1,0 +1,8 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.codeql/
+*.log
+*.tmp
+.DS_Store
